@@ -52,7 +52,7 @@ Now, you can grab a text editor and open that yml file, and start your translati
 
 **What will happen if there are 2 or more files named in `[any name here].<language code>.yml` format?**
 
-They will be loaded in the order of their file name. For instance, if you have `00_example.zh_CN.yml` and `01_translation.zh_CN.yml`, they both will be loaded. For duplicated translation keys in both file, translation in `01_translation.zh_CN.yml` will be used, because it is loaded later and will overwrite the translation with the same key in `00_example.zh_CN.yml` (For version 2.1+ only. Behaviors of that is undetermined in 2.0.x).
+They will be loaded in the order of their file name. For instance, if you have `00_example.zh-CN.yml` and `01_translation.zh-CN.yml`, they both will be loaded. For duplicated translation keys in both file, translation in `01_translation.zh-CN.yml` will be used, because it is loaded later and will overwrite the translation with the same key in `00_example.zh-CN.yml` (For version 2.1+ only. Behaviors of that is undetermined in 2.0.x).
 
 ## Legacy Translation File (TSV)
 For `strings.tsv` format translation file, please refer to [TheMysticSword's Guide](https://github.com/TheMysticSword/Localyssation/wiki/For-Translators). This is a legacy version of translation file format. **It is compatible**, but we suggest you to use `yml` format with Localyssation 2.x.
