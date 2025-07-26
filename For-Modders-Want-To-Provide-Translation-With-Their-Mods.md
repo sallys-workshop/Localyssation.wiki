@@ -1,0 +1,1 @@
+Simple publish your `*.<language code>.yml` along with your mod. Localyssation will detect them as long as they are somewhere in `plugins` folder. Note that language code should be same as locale ID (LCID) of your language. If you are not sure, see your target language's translation pack and copy `code` field value to your file name.
