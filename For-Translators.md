@@ -31,7 +31,7 @@ First step of translation is to create this descriptor file to register your lan
 }
 ```
 - `code` is a string of your language code. This field will be used in your translation file name.
-- `name` is how it is going to show in in-game language dropdown selection.
+- `name` is how it is going to show in in-game language dropdown selection. <img width="446" height="184" alt="图片" src="https://github.com/user-attachments/assets/8f1fbbb3-c29a-486e-8305-5f6bcb3dcf01" />
 - `autoShrinkOverflowingText` is whether the mod should shink texts when texts are too long.
 - `chatFont` is an object that contains information of the font you want to use to display text. This necessary when your language contains characters/letters that is not ASCII
   - This will replace any `TMP_Text` type of text boxes in game, includes:
