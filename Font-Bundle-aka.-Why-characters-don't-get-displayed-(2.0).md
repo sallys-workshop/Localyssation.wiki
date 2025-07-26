@@ -8,7 +8,7 @@ A font bundle is an "Asset Bundle" file mainly providing fonts, with `.fontbundl
 ## Step 1: Learn how to pack an AssetBundle with UnityEditor
 First you download and install a Unity editor. Here we suggest using Unity 2022.3.60 f1 (Consistent with ATLYSS Unity version). Any version near is OK.
 
-As for creating a Unity AssetBundle? There are plenty of lessons and tutorials on Internet. You can DOT IT! We believe in you!
+As for creating a Unity AssetBundle? There are plenty of lessons and tutorials on Internet. You can DO IT! We believe in you!
 
 ## Step 2: Adding fonts to Font Bundle
 Suppose you have gotten one or more preferred font files in TTF/OTF format. And at least one character set of your target language.
