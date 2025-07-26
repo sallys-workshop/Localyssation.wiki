@@ -1,5 +1,5 @@
 # How To Install
-Same as [TheMysticSword's Guide](https://github.com/TheMysticSword/Localyssation/wiki/For-Translators#setup)
+See [wiki#setup](https://github.com/sallys-workshop/Localyssation/wiki#setup)
 
 # Turn On Translator Mode
 - Open Settings interface
